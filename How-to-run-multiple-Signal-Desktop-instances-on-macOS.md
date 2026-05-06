@@ -7,7 +7,8 @@
 ## How to run multiple Signal Desktop instances on macOS
 
 1. Open the **Script Editor** app (inside Applications > Utilities)
-2. Paste this code into the editor:
+2. Select "New Document" from the dialog that opens
+3. Paste this code into the editor:
 
     ```applescript
     do shell script "open -na '/Applications/Signal.app' --args --user-data-dir=\"$HOME/.config/Signal-2\""
@@ -16,14 +17,14 @@
     _Note: You can change `Signal-2` to be any label you want if you need to run more than two instances._
 
 
-3. Go to **File > Save**
-4. Give the application a name (like "**Signal Launcher 2.app**")
-5. Choose where you want to save it (like your Applications folder)
-6. Click the dropdown that says "**Script**" and switch it to "**Application**"
+4. Go to **File > Save**
+    1. Give the application a name (like "**Signal Launcher 2.app**")
+    2. Choose where you want to save it like your main Applications folder. (By default, it will be in your user folder, which may be harder to remember.)
+    3.  Click the "**File Format**" dropdown and select "**Application**" (By default, "Script" will be selected, but we don't want that option)
 
-    <img width="599" height="517" alt="image" src="https://github.com/user-attachments/assets/45de51dc-1b4f-491d-9b6d-c4203ebe3788" />
+        <img width="599" height="517" alt="image" src="https://github.com/user-attachments/assets/45de51dc-1b4f-491d-9b6d-c4203ebe3788" />
 
-7. Press **Save**
-8. Launch the new app you just created. 
-
-Proceed with the steps to [link your new Signal Desktop instance with the account on your phone](https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices).
+    4. Press **Save**
+5. **Open the new app** you just created. (Navigate to the folder you saved it in and double-click it.)
+6. **Link the device:** Proceed with the usual steps to [link your new Signal Desktop instance with the account on your phone](https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices).
+7. **Keep the app to the dock (optional):** If you want to keep this copy of Signal in the dock, do this: right-click on the icon in the dock > Options > select "**Keep in dock**"
