@@ -25,6 +25,7 @@
 
         <img width="599" height="517" alt="image" src="https://github.com/user-attachments/assets/45de51dc-1b4f-491d-9b6d-c4203ebe3788" />
 
-5. **Open the new app** you just created. (Navigate to the folder you saved it in and double-click it.)
+5. **Drag the launch app to the Dock** (optional): (Navigate to the folder you saved it in and double-click it.)
+5. **Open the new app** you just created. 
 6. **Link the device:** Proceed with the usual steps to [link your new Signal Desktop instance with the account on your phone](https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices).
 7. **Keep the app to the dock (optional):** If you want to keep this copy of Signal in the dock, do this: right-click on the icon in the dock > Options > select "**Keep in dock**"
