@@ -10,7 +10,7 @@
 2. Paste this code into the editor:
 
     ```applescript
-    do shell script "'/Applications/Signal.app/Contents/MacOS/Signal' --user-data-dir=\"$HOME/.config/Signal-2\" &> /dev/null &"
+    do shell script "open -na '/Applications/Signal.app' --args --user-data-dir=\"$HOME/.config/Signal-2\""
     ```
 
     _Note: You can change `Signal-2` to be any label you want if you need to run more than two instances._
